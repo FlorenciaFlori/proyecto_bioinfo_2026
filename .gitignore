@@ -1,0 +1,7 @@
+# Ignorar todo el contenido del proyecto por defecto
+*
+
+# Mantener solo los archivos necesarios y este archivo de reglas
+!.gitignore
+!1dqe.fasta
+!requirements.txt
