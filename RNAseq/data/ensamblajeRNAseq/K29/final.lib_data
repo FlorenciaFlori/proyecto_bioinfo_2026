@@ -1,0 +1,95 @@
+Ü.---
+max read length: 51
+nomerge max read length: 51
+average read length: 50.8935
+average coverage: 4.41762
+libraries:
+  - type:            paired-end
+    number:          1
+    orientation:     fr
+    left reads:
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/GSNO_SRR1582646_1.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/GSNO_SRR1582647_1.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/GSNO_SRR1582648_1.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/wt_SRR1582649_1.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/wt_SRR1582650_1.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/wt_SRR1582651_1.fastq'
+    right reads:
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/GSNO_SRR1582646_2.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/GSNO_SRR1582647_2.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/GSNO_SRR1582648_2.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/wt_SRR1582649_2.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/wt_SRR1582650_2.fastq'
+      - '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/wt_SRR1582651_2.fastq'
+    data:
+      unmerged read length: 51
+      merged read length: 0
+      insert size mean: 137.502
+      insert size deviation: 37.0052
+      insert size left quantile: 99
+      insert size right quantile: 184
+      insert size median: 130
+      insert size mad: 23
+      insert size distribution: { 33: 1, 34: 2, 43: 2, 45: 1, 47: 1, 50: 1, 
+                                  53: 1, 57: 1, 58: 1, 59: 2, 60: 2, 61: 1, 
+                                  62: 1, 63: 1, 64: 1, 65: 1, 66: 2, 67: 2, 
+                                  68: 2, 69: 2, 70: 2, 71: 2, 72: 5, 73: 6, 
+                                  74: 3, 75: 6, 76: 4, 77: 3, 78: 7, 79: 9, 
+                                  80: 16, 81: 20, 82: 21, 83: 17, 84: 28, 
+                                  85: 20, 86: 20, 87: 21, 88: 30, 89: 25, 
+                                  90: 37, 91: 32, 92: 33, 93: 41, 94: 55, 
+                                  95: 49, 96: 53, 97: 58, 98: 52, 99: 64, 
+                                  100: 61, 101: 55, 102: 78, 103: 72, 104: 86, 
+                                  105: 76, 106: 88, 107: 78, 108: 96, 109: 87, 
+                                  110: 90, 111: 96, 112: 127, 113: 110, 
+                                  114: 75, 115: 112, 116: 119, 117: 111, 
+                                  118: 95, 119: 122, 120: 87, 121: 93, 
+                                  122: 121, 123: 85, 124: 120, 125: 118, 
+                                  126: 106, 127: 111, 128: 92, 129: 111, 
+                                  130: 124, 131: 98, 132: 101, 133: 90, 
+                                  134: 104, 135: 110, 136: 88, 137: 81, 
+                                  138: 75, 139: 73, 140: 89, 141: 83, 142: 73, 
+                                  143: 60, 144: 58, 145: 82, 146: 84, 147: 62, 
+                                  148: 69, 149: 62, 150: 72, 151: 62, 152: 69, 
+                                  153: 56, 154: 49, 155: 55, 156: 48, 157: 57, 
+                                  158: 51, 159: 46, 160: 55, 161: 43, 162: 48, 
+                                  163: 35, 164: 39, 165: 42, 166: 48, 167: 28, 
+                                  168: 33, 169: 34, 170: 39, 171: 36, 172: 33, 
+                                  173: 28, 174: 35, 175: 38, 176: 28, 177: 25, 
+                                  178: 26, 179: 30, 180: 26, 181: 30, 182: 30, 
+                                  183: 29, 184: 27, 185: 17, 186: 18, 187: 13, 
+                                  188: 18, 189: 19, 190: 20, 191: 18, 192: 20, 
+                                  193: 17, 194: 15, 195: 14, 196: 22, 197: 14, 
+                                  198: 21, 199: 9, 200: 14, 201: 15, 202: 9, 
+                                  203: 14, 204: 21, 205: 8, 206: 10, 207: 9, 
+                                  208: 10, 209: 13, 210: 6, 211: 7, 212: 11, 
+                                  213: 11, 214: 6, 215: 13, 216: 5, 217: 12, 
+                                  218: 8, 219: 6, 220: 5, 221: 10, 222: 8, 
+                                  223: 12, 224: 4, 225: 4, 226: 6, 227: 6, 
+                                  228: 7, 229: 6, 230: 6, 231: 2, 232: 3, 
+                                  233: 10, 234: 6, 235: 4, 236: 5, 237: 3, 
+                                  238: 3, 239: 3, 240: 4, 241: 1, 242: 8, 
+                                  244: 5, 245: 4, 246: 4, 247: 2, 248: 5, 
+                                  249: 5, 250: 4, 251: 3, 252: 3, 253: 3, 
+                                  254: 1, 255: 2, 256: 2, 257: 2, 258: 4, 
+                                  259: 2, 260: 1, 261: 5, 262: 3, 263: 4, 
+                                  264: 1, 266: 1, 267: 4, 268: 3, 269: 2, 
+                                  270: 3, 271: 1, 272: 3, 273: 3, 274: 3, 
+                                  275: 4, 276: 1, 278: 1, 279: 1, 280: 1, 
+                                  281: 2, 282: 2, 283: 2, 284: 2, 285: 1, 
+                                  286: 1, 287: 2, 288: 2, 289: 3, 291: 1, 
+                                  292: 1, 296: 1, 298: 4, 299: 5, 301: 1, 
+                                  303: 2, 304: 2, 306: 1 }
+      pi threshold:    0
+      binary reads info:
+        binary converted: true
+        bin reads info file: '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/ensamblajeRNAseq/.bin_reads/INFO_0'
+        paired read prefix: '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/ensamblajeRNAseq/.bin_reads/paired_0'
+        merged read prefix: '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/ensamblajeRNAseq/.bin_reads/merged_0'
+        single read prefix: '/mnt/c/Users/fvarg/OneDrive/Desktop/RNAseq/data/ensamblajeRNAseq/.bin_reads/single_0'
+        chunk num:       12
+      single reads mapped: false
+      library index:   0
+      number of reads: 120000
+      total nucleotides: 6107221
+...

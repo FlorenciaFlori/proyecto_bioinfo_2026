@@ -1,0 +1,23 @@
+Assembly	transcripts
+# contigs (>= 0 bp)	956
+# contigs (>= 1000 bp)	14
+# contigs (>= 5000 bp)	0
+# contigs (>= 10000 bp)	0
+# contigs (>= 25000 bp)	0
+# contigs (>= 50000 bp)	0
+Total length (>= 0 bp)	278497
+Total length (>= 1000 bp)	18855
+Total length (>= 5000 bp)	0
+Total length (>= 10000 bp)	0
+Total length (>= 25000 bp)	0
+Total length (>= 50000 bp)	0
+# contigs	106
+Largest contig	2175
+Total length	79613
+GC (%)	44.43
+N50	736
+N90	534
+auN	870.5
+L50	39
+L90	91
+# N's per 100 kbp	188.41

@@ -1,0 +1,13 @@
+receptor = BmorOR17.pdbqt
+ligand = bombykol.pdbqt
+
+center_x = -2.072
+center_y = 1.143
+center_z = -0.003
+
+size_x = 24
+size_y = 24
+size_z = 24
+
+out = bombykol_out.pdbqt
+exhaustiveness = 8
